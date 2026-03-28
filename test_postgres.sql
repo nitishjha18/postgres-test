@@ -1,4 +1,4 @@
-CREATE TYPE project_status AS ENUM ('active', 'completed', 'archived',);
+CREATE TYPE project_status AS ENUM ('active', 'completed', 'archived');
 CREATE TYPE task_status AS ENUM ('pending', 'in_progress', 'completed','cancelled');
 CREATE TYPE members_role AS ENUM ('owner', 'admin', 'member');
 
